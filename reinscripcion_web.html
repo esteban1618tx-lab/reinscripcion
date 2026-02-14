@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proceso de Reinscripción - Instituto Universitario Mexiquense</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .logo {
+      display: block;
+      margin: 0 auto 10px auto;
+      max-width: 140px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 5px;
+    }
+    h2 {
+      text-align: center;
+      margin-top: 0;
+      color: #555;
+      font-weight: normal;
+      font-size: 18px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #2c3e50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1a252f;
+    }
+    .note {
+      font-size: 13px;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Logo de la escuela -->
+    <img src="ium.jpg" alt="Logo IUM" class="logo">
+
+    <h1>Instituto Universitario Mexiquense</h1>
+    <h2>Formulario de Reinscripción Semestral</h2>
+
+    <p>Completa el siguiente formulario para realizar tu proceso de reinscripción.</p>
+
+    <!-- IMPORTANTE:
+    Para recibir las respuestas en tu correo, crea una cuenta gratuita en
+    https://formspree.io
+    1. Regístrate
+    2. Crea un nuevo formulario
+    3. Copia tu endpoint y reemplázalo en la línea action=""
+    -->
+
+    <form action="https://formspree.io/f/TU_ENDPOINT" method="POST" enctype="multipart/form-data">
+
+      <label>Nombre completo</label>
+      <input type="text" name="nombre" required>
+
+      <label>Matrícula</label>
+      <input type="text" name="matricula" required>
+
+      <label>Semestre al que se reinscribe</label>
+      <select name="semestre" required>
+        <option value="">Seleccione</option>
+        <option>Segundo</option>
+        <option>Tercero</option>
+        <option>Cuarto</option>
+        <option>Quinto</option>
+        <option>Sexto</option>
+        <option>Séptimo</option>
+      </select>
+
+      <label>Carrera</label>
+      <input type="text" name="carrera" required>
+
+      <label>Teléfono</label>
+      <input type="tel" name="telefono" required>
+
+      <label>Correo electrónico del alumno</label>
+      <inputa><input type="email" name="correo_alumno" required>
+
+      <label>Nombre del tutor</label>
+      <input type="text" name="nombre_tutor" required>
+
+      <label>Teléfono celular del tutor</label>
+      <input type="tel" name="celular_tutor" required>
+
+      <label>Subir recibo de pago (PDF o imagen)</label>
+      <input type="file" name="recibo_pago" accept=".pdf,image/*" required>
+
+      <label>Comentarios adicionales</label>
+      <textarea name="comentarios" rows="4"></textarea>
+
+      <button type="submit">Enviar Reinscripción</button>
+      <p class="note">Después de enviar, recibirás confirmación en pantalla.</p>
+    </form>
+  </div>
+</body>
+</html>
